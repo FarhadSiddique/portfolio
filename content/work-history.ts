@@ -21,8 +21,10 @@ export const workHistory: Job[] = [
         title: "Senior Associate – Mobile Adoption & Engagement",
         period: "Feb 2026 – Present",
         bullets: [
-          "Building in-app feedback loop to capture real-time customer insights and inform product decisions.",
-          "Driving MAU growth strategy, identifying and executing engagement opportunities across the customer base.",
+          "Laying groundwork for a multi-year mobile engagement strategy targeting 3x platform value growth, spanning activation, retention, and in-app experience across the customer journey.",
+          "Redesigning engagement metrics framework to replace vanity metrics with outcome-connected signals; pulling raw Snowflake data and building monitoring scripts to track leading indicators tied directly to platform value.",
+          "Leading in-app customer feedback loop initiative to capture real-time insights and shorten discovery cycles, projected to reduce product iteration time by ~30%.",
+          "Using Claude Code (connected to platforms including Snowflake, Jira, Confluence, and Figma) to accelerate workflows across the full product lifecycle, while pioneering AI adoption within the team by training teammates on effective Claude Code use.",
         ],
       },
       {

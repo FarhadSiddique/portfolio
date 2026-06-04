@@ -24,6 +24,7 @@ export const skills: Record<string, string[]> = {
     "AWS",
   ],
   "AI & APIs": [
+    "Claude Code",
     "Claude API",
     "OpenAI API",
     "Gemini API",
