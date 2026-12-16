@@ -27,6 +27,7 @@ export default function ResumePage() {
           <a href={resume.github} target="_blank" rel="noopener noreferrer" className="hover:text-blue-600 transition-colors">
             GitHub
           </a>
+          <span className="text-xs text-slate-400 mt-1">Updated {resume.lastUpdated}</span>
         </div>
       </div>
 

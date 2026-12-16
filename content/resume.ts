@@ -7,6 +7,7 @@ export const resume = {
   linkedin: "https://linkedin.com/in/farhad-siddique/",
   github: "https://github.com/FarhadSiddique",
   website: "https://farhadsiddique.com",
+  lastUpdated: "December 2026",
   summary: [
     "Product Manager with 5 years of experience across financial systems, payments, customer engagement and bootstrapping. Currently working at Capital One, leading data driven strategies to reduce credit loss and creating solutions that help Canadians every day.",
     "I take ideas from brainstorm to roadmap to working prototype, and I'm comfortable building multi-agent AI workflows to turn concepts into real products. Vibe coding my left field ideas into existence is basically a second job at this point. Before Capital One, I co-founded two startups. Currently building BudgetSync and quietly working on something new — check the projects page if you're curious.",
