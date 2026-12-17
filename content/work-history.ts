@@ -18,7 +18,7 @@ export const workHistory: Job[] = [
     location: "Toronto, ON · Hybrid",
     roles: [
       {
-        title: "Senior Associate – Mobile Adoption & Engagement",
+        title: "Senior Product Manager, Mobile Adoption & Engagement Lead",
         period: "Feb 2026 – Present",
         bullets: [
           "Laid groundwork for a multi-year mobile engagement strategy targeting 3x platform value growth; influenced senior leaders to reprioritize app engagement by drawing direct connections to revenue outcomes.",
