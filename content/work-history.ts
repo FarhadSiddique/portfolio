@@ -42,9 +42,9 @@ export const workHistory: Job[] = [
         title: "Process/Product Manager - Customer Decisioning & Digital Channels",
         period: "May 2022 – Dec 2023",
         bullets: [
-          "Owned customer segmentation system for Capital One Canada's Customer Resiliency team, driving targeting strategies across all interaction channels and customer journey touchpoints.",
+          "Owned customer segmentation system for Capital One Canada's Collections and Recoveries team, driving targeting strategies across all interaction channels and customer journey touchpoints.",
           "Redesigned segmentation logic for vendor optimization, delivering $1.7M in cost savings.",
-          "Launched and scaled digital communications portfolio (Email, SMS, Push), increasing penetration by 21% and driving +4% in payments.",
+          "Launched and scaled digital communications portfolio (Email, SMS, Push), increasing penetration by 21% and driving a 4% increase in payments.",
           "Maintained regulatory compliance standards for segmentation systems, delivering a Satisfactory audit outcome in 2023.",
         ],
       },
